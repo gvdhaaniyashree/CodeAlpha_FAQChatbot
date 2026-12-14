@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AskMate AI | Your Intelligent Assistant</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="background-glow glow-one"></div>
+    <div class="background-glow glow-two"></div>
+    <div class="particles" id="particles"></div>
+
+    <div class="app-container">
+
+        <header class="navbar">
+            <div class="brand">
+                <div class="brand-icon">✦</div>
+                <span>AskMate<span class="highlight">AI</span></span>
+            </div>
+
+            <div class="status">
+                <span class="status-dot"></span>
+                AI Assistant Online
+            </div>
+        </header>
+
+        <main class="main-content">
+
+            <section class="welcome-section" id="welcomeSection">
+
+                <div class="ai-orb">
+                    <div class="orb-ring"></div>
+                    <div class="orb-core">✦</div>
+                </div>
+
+                <p class="eyebrow">YOUR PERSONAL AI ASSISTANT</p>
+
+                <h1>Ask anything.<br>
+                    <span class="gradient-text">Discover everything.</span>
+                </h1>
+
+                <p class="subtitle">
+                    Your intelligent companion for learning, exploring,
+                    problem-solving and discovering new ideas.
+                </p>
+
+                <div class="suggestions">
+                    <button class="suggestion" data-question="What is artificial intelligence?">
+                        ✨ Explain AI
+                    </button>
+
+                    <button class="suggestion" data-question="How does machine learning work?">
+                        🧠 Machine Learning
+                    </button>
+
+                    <button class="suggestion" data-question="Give me some productivity tips">
+                        ⚡ Productivity
+                    </button>
+
+                    <button class="suggestion" data-question="How can I learn Python?">
+                        💻 Learn Python
+                    </button>
+                </div>
+
+            </section>
+
+            <section class="chat-section">
+
+                <div class="chat-messages" id="chatMessages"></div>
+
+                <div class="typing-indicator" id="typingIndicator">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <small>AskMate is thinking...</small>
+                </div>
+
+            </section>
+
+            <div class="input-area">
+                <div class="input-wrapper">
+
+                    <textarea
+                        id="userInput"
+                        placeholder="Ask me anything..."
+                        rows="1"
+                    ></textarea>
+
+                    <button id="sendButton" class="send-button" aria-label="Send message">
+                        ➤
+                    </button>
+
+                </div>
+
+                <p class="input-note">
+                    AskMate AI can make mistakes. Verify important information.
+                </p>
+            </div>
+
+        </main>
+
+        <footer>
+            Crafted with <span>♥</span> by AskMate AI
+        </footer>
+
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>

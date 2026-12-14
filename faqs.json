@@ -1,0 +1,62 @@
+[
+    {
+        "question": "What is artificial intelligence?",
+        "answer": "Artificial Intelligence (AI) is a technology that enables computers to perform tasks that normally require human intelligence, such as learning, reasoning and problem-solving."
+    },
+    {
+        "question": "What is machine learning?",
+        "answer": "Machine Learning is a branch of AI that allows computers to learn from data and improve their performance without being explicitly programmed for every task."
+    },
+    {
+        "question": "What is Python?",
+        "answer": "Python is a popular, beginner-friendly programming language used in web development, automation, data science, AI and machine learning."
+    },
+    {
+        "question": "What is HTML?",
+        "answer": "HTML stands for HyperText Markup Language. It is used to structure content on web pages."
+    },
+    {
+        "question": "What is CSS?",
+        "answer": "CSS stands for Cascading Style Sheets. It controls the appearance, layout, colours, fonts and animations of websites."
+    },
+    {
+        "question": "What is JavaScript?",
+        "answer": "JavaScript is a programming language that makes websites interactive through features such as animations, dynamic content and user interactions."
+    },
+    {
+        "question": "What is a chatbot?",
+        "answer": "A chatbot is a software application that communicates with users through text or voice and provides automated responses."
+    },
+    {
+        "question": "What is NLP?",
+        "answer": "Natural Language Processing (NLP) is a branch of AI that helps computers understand, interpret and respond to human language."
+    },
+    {
+        "question": "What is cloud computing?",
+        "answer": "Cloud computing provides computing services such as storage, servers and databases over the internet."
+    },
+    {
+        "question": "What is GitHub?",
+        "answer": "GitHub is a platform that helps developers store, manage, share and collaborate on code using Git."
+    },
+    {
+        "question": "What is an API?",
+        "answer": "An API (Application Programming Interface) allows different software applications to communicate and exchange information."
+    },
+    {
+        "question": "How can I learn programming?",
+        "answer": "Start with a beginner-friendly language like Python, practise basic concepts, build small projects and gradually solve programming problems."
+    },
+    {
+        "question": "What is cybersecurity?",
+        "answer": "Cybersecurity is the practice of protecting computers, networks, applications and data from digital attacks."
+    },
+    {
+        "question": "What is data science?",
+        "answer": "Data Science involves collecting, analysing and interpreting data to discover useful patterns and insights."
+    },
+    {
+        "question": "What is web development?",
+        "answer": "Web development is the process of creating websites and web applications using frontend and backend technologies."
+    }
+]
